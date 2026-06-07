@@ -1,0 +1,15 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - name: 저장소 코드 가져오기 (Checkout)
+      uses: actions/checkout@v3
+
+    - name: 도커 환경 빌드 테스트 (Docker Compose)
+      run: docker-compose build
