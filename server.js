@@ -5,6 +5,8 @@ const path = require('path');
 const app = express();
 const PORT = 3000;
 
+
+
 // 미들웨어 설정
 app.use(cors());
 app.use(express.json()); // JSON 형태의 데이터 통신을 위한 설정

@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000/api';
+const API_URL = '/api';
 
 const postForm = document.getElementById('post-form');
 const postsContainer = document.getElementById('posts-container');
